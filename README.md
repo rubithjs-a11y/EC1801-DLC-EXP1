@@ -2,6 +2,9 @@
 ### EXPERIMENT 1 
 ### MINIMIZATION AND IMPLEMENTATION OF BOOLEAN FUNCTION
 ## Aim
+# Name : Rubith J S
+# reference number : 26013038
+
 To minimize and implement a Boolean function using logic gates and verify the functionality using Synopsys VCS and DVE.
 ## Software Required
 •	Synopsys VCS
@@ -22,10 +25,12 @@ exp1_boolean_min.vcd	VCD waveform dump generated during simulation
 ## Verilog Program
 
 
+<img width="1600" height="901" alt="WhatsApp Image 2026-11-30 at 8 18 47 PM" src="https://github.com/user-attachments/assets/b262b330-299f-425c-a2e8-0d38012bfafd" />
 
 ## TestBench Program
 
 
+<img width="1600" height="901" alt="WhatsApp Image 2026-11-30 at 8 18 48 PM" src="https://github.com/user-attachments/assets/a991c899-bdca-4ee7-a715-91ba2c403fa7" />
 
 
 
@@ -85,6 +90,7 @@ and successfully implemented using Verilog HDL.
 
 ## OUTPUT
 
+<img width="1600" height="826" alt="WhatsApp Image 2026-11-30 at 8 18 50 PM" src="https://github.com/user-attachments/assets/a2df34ac-7fda-4623-a29a-689b38afa436" />
 
 
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis.
